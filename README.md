@@ -15,4 +15,4 @@ This application is used as Application code for the for the following projects:
 
 ## Continuous Integration (CI)
 Here we configure a Continuous Integration (CI) pipeline for this application. 
-This CI is a full DevSecops CI with security scans that runs funtional tests, performs security tests (gitleaks, njscanm semgrep and retire.js), imports findings, build and pushes image, and scans the image.
+This CI is a full DevSecops CI with security scans that runs functional tests, performs security tests (Gitleaks, Njscan, Semgrep and Retire.js), imports findings, build and pushes image, and scans the image.
